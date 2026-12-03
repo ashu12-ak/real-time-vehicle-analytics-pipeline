@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+*.pt
+outputs/
+.DS_Store
+videos/*.mp4
